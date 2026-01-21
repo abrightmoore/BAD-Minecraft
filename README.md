@@ -9,7 +9,7 @@ Bedrock Add-On Dev for Minecraft is a configuration framework for making real wo
 # How it works
 BAD Minecraft provides a Map called PRODUCT that defines what should happen in your project. it includes:
 - Responding to a player using a custom or vanilla item
-- Regular repeating Player or per-Dinensionn tasks
+- Regular repeating Player or per-Dimension tasks
 - Scheduled activities
 - Detecting items in equipment slots or inventory
 - Applying effects
