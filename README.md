@@ -7,6 +7,8 @@ Bedrock Add-On Dev for Minecraft is a configuration framework for making real wo
 - https://github.com/abrightmoore/timeline-add-on
 
 # How it works
+You define your Add-On in meta-data and pass around a CONTEXT that defines what functions get called and what they do. Many common tasks are templated so you don't necessarily need to write any code unless you're extending the framework.
+
 BAD Minecraft provides a Map called PRODUCT that defines what should happen in your project. it includes:
 - Responding to a player using a custom or vanilla item
 - Regular repeating Player or per-Dimension tasks
